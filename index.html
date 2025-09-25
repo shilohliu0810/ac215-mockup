@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetOnMe - Commit to Your Goals</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fas fa-chart-line"></i>
+            <span>BetOnMe</span>
+        </div>
+        <div class="nav-links">
+            <a href="#" class="nav-link active" data-page="home">
+                <i class="fas fa-home"></i>
+                <span>Feed</span>
+            </a>
+            <a href="#" class="nav-link" data-page="verify">
+                <i class="fas fa-camera"></i>
+                <span>Verify</span>
+            </a>
+            <a href="#" class="nav-link" data-page="profile">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-primary">+ New Bet</button>
+            <div class="user-avatar">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="User">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Feed Page -->
+        <div id="home-page" class="page active">
+            <div class="page-header">
+                <h1>Today's Bets</h1>
+                <div class="stats-overview">
+                    <div class="stat">
+                        <span class="stat-value">$2,847</span>
+                        <span class="stat-label">Total Wagered</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">73%</span>
+                        <span class="stat-label">Win Rate</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">$421</span>
+                        <span class="stat-label">Profit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feed Filters -->
+            <div class="feed-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">My Bets</button>
+                <button class="filter-btn">Friends</button>
+                <button class="filter-btn">Trending</button>
+            </div>
+
+            <!-- Betting Feed -->
+            <div class="feed">
+                <!-- Bet Card 1 -->
+                <div class="bet-card">
+                    <div class="bet-header">
+                        <div class="user-info">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=40&h=40&fit=crop&crop=face" alt="Alex">
+                            <div>
+                                <h3>Alex Chen</h3>
+                                <p>Verified • 2h ago</p>
+                            </div>
+                        </div>
+                        <div class="bet-category">
+                            <i class="fas fa-dumbbell"></i>
+                            <span>Fitness</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bet-content">
+                        <h2>Will Alex go to the gym 5 days this week?</h2>
+                        <p>Starting Monday, I commit to hitting the gym for at least 1 hour each day, 5 days this week. Need the accountability!</p>
+                        
+                        <div class="bet-meta">
+                            <div class="bet-odds">
+                                <span class="odds-label">Current Odds:</span>
+                                <span class="odds-value">Yes: 65% • No: 35%</span>
+                            </div>
+                            <div class="bet-deadline">
+                                <i class="fas fa-clock"></i>
+                                <span>Ends in 5 days</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bet-actions">
+                        <div class="bet-amount">
+                            <span>Total Wagered: $847</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div class="action-buttons">
+                            <button class="btn-bet btn-bet-yes">
+                                <i class="fas fa-thumbs-up"></i>
+                                Bet YES
+                            </button>
+                            <button class="btn-bet btn-bet-no">
+                                <i class="fas fa-thumbs-down"></i>
+                                Bet NO
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bet-participants">
+                        <div class="participant-list">
+                            <span class="participant-count">23 people betting</span>
+                            <div class="participant-avatars">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=24&h=24&fit=crop&crop=face" alt="">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=24&h=24&fit=crop&crop=face" alt="">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=24&h=24&fit=crop&crop=face" alt="">
+                                <span class="more-count">+20</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bet Card 2 -->
+                <div class="bet-card">
+                    <div class="bet-header">
+                        <div class="user-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face" alt="Sophie">
+                            <div>
+                                <h3>Sophie Martinez</h3>
+                                <p>Verified • 4h ago</p>
+                            </div>
+                        </div>
+                        <div class="bet-category">
+                            <i class="fas fa-weight"></i>
+                            <span>Health</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bet-content">
+                        <h2>Will Sophie lose 5 pounds by month-end?</h2>
+                        <p>Time to get serious about my fitness goals. I'm betting on myself to lose 5 pounds by December 31st through diet and exercise.</p>
+                        
+                        <div class="bet-meta">
+                            <div class="bet-odds">
+                                <span class="odds-label">Current Odds:</span>
+                                <span class="odds-value">Yes: 78% • No: 22%</span>
+                            </div>
+                            <div class="bet-deadline">
+                                <i class="fas fa-clock"></i>
+                                <span>Ends in 12 days</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bet-actions">
+                        <div class="bet-amount">
+                            <span>Total Wagered: $1,234</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 78%"></div>
+                            </div>
+                        </div>
+                        <div class="action-buttons">
+                            <button class="btn-bet btn-bet-yes">
+                                <i class="fas fa-thumbs-up"></i>
+                                Bet YES
+                            </button>
+                            <button class="btn-bet btn-bet-no">
+                                <i class="fas fa-thumbs-down"></i>
+                                Bet NO
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bet-participants">
+                        <div class="participant-list">
+                            <span class="participant-count">31 people betting</span>
+                            <div class="participant-avatars">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=24&h=24&fit=crop&crop=face" alt="">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=24&h=24&fit=crop&crop=face" alt="">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=24&h=24&fit=crop&crop=face" alt="">
+                                <span class="more-count">+28</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bet Card 3 -->
+                <div class="bet-card">
+                    <div class="bet-header">
+                        <div class="user-info">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=40&h=40&fit=crop&crop=face" alt="Mike">
+                            <div>
+                                <h3>Mike Johnson</h3>
+                                <p>Verified • 6h ago</p>
+                            </div>
+                        </div>
+                        <div class="bet-category">
+                            <i class="fas fa-book"></i>
+                            <span>Learning</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bet-content">
+                        <h2>Will Mike complete the Python course in 30 days?</h2>
+                        <p>Starting my coding journey! Committing to complete the entire Python for Data Science course on Coursera within 30 days.</p>
+                        
+                        <div class="bet-meta">
+                            <div class="bet-odds">
+                                <span class="odds-label">Current Odds:</span>
+                                <span class="odds-value">Yes: 52% • No: 48%</span>
+                            </div>
+                            <div class="bet-deadline">
+                                <i class="fas fa-clock"></i>
+                                <span>Ends in 27 days</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bet-actions">
+                        <div class="bet-amount">
+                            <span>Total Wagered: $623</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 52%"></div>
+                            </div>
+                        </div>
+                        <div class="action-buttons">
+                            <button class="btn-bet btn-bet-yes">
+                                <i class="fas fa-thumbs-up"></i>
+                                Bet YES
+                            </button>
+                            <button class="btn-bet btn-bet-no">
+                                <i class="fas fa-thumbs-down"></i>
+                                Bet NO
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bet-participants">
+                        <div class="participant-list">
+                            <span class="participant-count">15 people betting</span>
+                            <div class="participant-avatars">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=24&h=24&fit=crop&crop=face" alt="">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=24&h=24&fit=crop&crop=face" alt="">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=24&h=24&fit=crop&crop=face" alt="">
+                                <span class="more-count">+12</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Verification Page -->
+        <div id="verify-page" class="page">
+            <div class="page-header">
+                <h1>Verify Your Goal</h1>
+                <p>Take a selfie to confirm you've completed your commitment</p>
+            </div>
+
+            <div class="verification-container">
+                <div class="verification-card">
+                    <div class="verification-header">
+                        <h2>Your Active Bet</h2>
+                        <div class="bet-status active">In Progress</div>
+                    </div>
+                    
+                    <div class="verification-bet">
+                        <h3>Will you go to the gym 5 days this week?</h3>
+                        <div class="verification-progress">
+                            <div class="progress-item completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Monday - Gym Session</span>
+                                <small>Verified 2 days ago</small>
+                            </div>
+                            <div class="progress-item completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Tuesday - Gym Session</span>
+                                <small>Verified 1 day ago</small>
+                            </div>
+                            <div class="progress-item current">
+                                <i class="fas fa-camera"></i>
+                                <span>Wednesday - Gym Session</span>
+                                <small>Pending verification</small>
+                            </div>
+                            <div class="progress-item">
+                                <i class="fas fa-circle"></i>
+                                <span>Thursday - Gym Session</span>
+                                <small>Not started</small>
+                            </div>
+                            <div class="progress-item">
+                                <i class="fas fa-circle"></i>
+                                <span>Friday - Gym Session</span>
+                                <small>Not started</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="camera-section">
+                        <div class="camera-preview">
+                            <div class="camera-placeholder">
+                                <i class="fas fa-camera"></i>
+                                <p>Camera Preview</p>
+                            </div>
+                        </div>
+                        
+                        <div class="verification-instructions">
+                            <h4>Verification Requirements:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Your face must be visible</li>
+                                <li><i class="fas fa-check"></i> Gym equipment or environment visible</li>
+                                <li><i class="fas fa-check"></i> Good lighting and clear image</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn-capture">
+                            <i class="fas fa-camera"></i>
+                            Take Verification Photo
+                        </button>
+                    </div>
+
+                    <div class="ai-verification">
+                        <div class="verification-status">
+                            <i class="fas fa-brain"></i>
+                            <span>AI Verification: Ready</span>
+                        </div>
+                        <p>Our AI will automatically verify your identity and gym environment with 95%+ accuracy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile Page -->
+        <div id="profile-page" class="page">
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="User">
+                    <div class="verification-badge">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h1>Alex Chen</h1>
+                    <p>@alexchen • Verified User</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span class="stat-value">$2,847</span>
+                            <span class="stat-label">Total Wagered</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">73%</span>
+                            <span class="stat-label">Win Rate</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">$421</span>
+                            <span class="stat-label">Net Profit</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-content">
+                <div class="profile-tabs">
+                    <button class="tab-btn active" data-tab="bets">My Bets</button>
+                    <button class="tab-btn" data-tab="activity">Activity</button>
+                    <button class="tab-btn" data-tab="achievements">Achievements</button>
+                </div>
+
+                <div class="tab-content">
+                    <div id="bets-tab" class="tab-panel active">
+                        <div class="my-bets">
+                            <div class="bet-item">
+                                <div class="bet-info">
+                                    <h3>Will I go to the gym 5 days this week?</h3>
+                                    <p>Created 2 days ago • Ends in 5 days</p>
+                                </div>
+                                <div class="bet-status">
+                                    <span class="status-badge in-progress">In Progress</span>
+                                    <span class="bet-amount">$847 wagered</span>
+                                </div>
+                            </div>
+
+                            <div class="bet-item">
+                                <div class="bet-info">
+                                    <h3>Will I read 10 books this month?</h3>
+                                    <p>Completed 5 days ago</p>
+                                </div>
+                                <div class="bet-status">
+                                    <span class="status-badge won">Won</span>
+                                    <span class="bet-amount">+$156 profit</span>
+                                </div>
+                            </div>
+
+                            <div class="bet-item">
+                                <div class="bet-info">
+                                    <h3>Will I wake up before 7 AM daily?</h3>
+                                    <p>Completed 2 weeks ago</p>
+                                </div>
+                                <div class="bet-status">
+                                    <span class="status-badge lost">Lost</span>
+                                    <span class="bet-amount">-$89 loss</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="activity-tab" class="tab-panel">
+                        <div class="activity-feed">
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-camera"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <h4>Verified gym session</h4>
+                                    <p>Successfully verified your Tuesday workout</p>
+                                    <small>1 day ago</small>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <h4>Won a bet!</h4>
+                                    <p>Completed reading 10 books this month</p>
+                                    <small>5 days ago</small>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <h4>New follower</h4>
+                                    <p>Sophie Martinez started following your bets</p>
+                                    <small>1 week ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="achievements-tab" class="tab-panel">
+                        <div class="achievements">
+                            <div class="achievement unlocked">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-fire"></i>
+                                </div>
+                                <div class="achievement-info">
+                                    <h4>Streak Master</h4>
+                                    <p>Completed 7 consecutive daily goals</p>
+                                </div>
+                                <div class="achievement-badge">Unlocked</div>
+                            </div>
+
+                            <div class="achievement unlocked">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <div class="achievement-info">
+                                    <h4>Sharp Shooter</h4>
+                                    <p>Achieved 80% win rate</p>
+                                </div>
+                                <div class="achievement-badge">Unlocked</div>
+                            </div>
+
+                            <div class="achievement locked">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-crown"></i>
+                                </div>
+                                <div class="achievement-info">
+                                    <h4>Goal Crusher</h4>
+                                    <p>Win 50 bets total</p>
+                                </div>
+                                <div class="achievement-badge">Locked</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
